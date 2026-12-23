@@ -1,0 +1,23 @@
+# Executables: published under Releases, not in the repository
+*.exe
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Measurement logs saved by the program
+Server_clock_log_*.txt
+
+# Editors and operating systems
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
